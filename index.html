@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Movie Management System</h1>
+
+  <!-- Add Movie Form -->
+  <section>
+    <h2>Add Movie</h2>
+    <input type="number" id="directorId" placeholder="Director ID">
+    <input type="text" id="movieName" placeholder="Movie Name">
+    <input type="text" id="leadActor" placeholder="Lead Actor">
+    <button id="addMovieBtn">Add Movie</button>
+    <p id="addMovieMsg"></p>
+  </section>
+
+  <!-- Movies List -->
+  <section>
+    <h2>All Movies</h2>
+    <ul id="moviesList"></ul>
+  </section>
+
+  <!-- Directors List -->
+  <section>
+    <h2>All Directors</h2>
+    <ul id="directorsList"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
