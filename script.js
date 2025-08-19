@@ -1,4 +1,4 @@
-const API_BASE = 'https://library-backend-3ka8.onrender.com/';
+const API_BASE = 'https://library-backend-3ka8.onrender.com';
 
 // --- Add Movie ---
 document.getElementById('addMovieBtn').onclick = async () => {
